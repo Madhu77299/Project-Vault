@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+HEAD
 # Project Vault
 
 ## Project info
@@ -70,4 +70,4 @@ Yes, you can!
 Yes. Configure your DNS and hosting provider's domain settings to point to your deployed frontend.
 =======
 # Project-Vault
->>>>>>> c6146ac7b49d3d7d36db1718d90547a8e2de0705
+c6146ac7b49d3d7d36db1718d90547a8e2de0705
