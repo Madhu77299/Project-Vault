@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Project Vault
 
 ## Project info
@@ -67,3 +68,6 @@ Build and deploy the frontend output from `frontend/dist` using your hosting pro
 Yes, you can!
 
 Yes. Configure your DNS and hosting provider's domain settings to point to your deployed frontend.
+=======
+# Project-Vault
+>>>>>>> c6146ac7b49d3d7d36db1718d90547a8e2de0705
